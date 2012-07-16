@@ -1,0 +1,26 @@
+Specifications for AstroQuery modules & functions
+=================================================
+
+Catalog Query Tools
+-------------------
+Should include the following 'helper functions':
+
+- query_[catalog]_radec
+- query_[catalog]_hmsdms [coordinates specified as a sexagesimal string]
+- query_[catalog]_gal
+
+These functions should accept at minimum (longitude, latitude, size).  The size should be *arcminutes* by default.  The default tools should, if possible, define a circular search.  They should also accept a 'save' keyword to determine whether the file should be saved onto the HD, a 'directory' keyword defaulting to './' to determine where a file should be saved, and a 'savename' keyword to specify a filename.
+
+These functions should return a Table instance (either atpy or astropy.tables... not sure what is defined yet in astropy)
+
+Image Query Tools
+-----------------
+Should include the following 'helper functions':
+
+- query_[imageserver]_radec
+- query_[imageserver]_hmsdms [coordinates specified as a sexagesimal string]
+- query_[imageserver]_gal
+
+These functions should accept at minimum (longitude, latitude, size).  The size should be *arcminutes* by default.  The size should define a square region by default.  They should also accept a 'save' keyword to determine whether the file should be saved onto the HD, a 'directory' keyword defaulting to './' to determine where a file should be saved, and a 'savename' keyword to specify a filename [only valid if there is a single file?  Maybe save_prefix instead?]
+
+These functions should return a list of astropy.io.fits.HDUList (even if there is only one file returned, because many services will return multiple files).  

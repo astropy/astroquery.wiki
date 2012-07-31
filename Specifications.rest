@@ -3,6 +3,9 @@ Specifications for AstroQuery modules & functions
 
 Catalog Query Tools
 -------------------
+Must include:
+- query_[catalog] which accepts an astropy.Coordinates object [when such a thing exists]
+
 Should include the following 'helper functions':
 
 - query_[catalog]_radec

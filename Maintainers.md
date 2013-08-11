@@ -4,15 +4,17 @@ Here is a list of maintainers (their github user name), which we can use to assi
 * besancon: @keflavich
 * fermi: @cdeil
 * irsa: @keflavich
-* irsa_dust: @dshiga
+* irsa_dust: @dshiga, @keflavich
 * magpis: @keflavich
-* ned: @willettk
+* ned: @willettk, @keflavich
 * nist: @keflavich
 * nrao: @keflavich
+* nvas: @keflavich
 * sdss: @mirochaj
-* simbad: @fgrollier
+* simbad: @fgrollier, @keflavich
 * splatalogue: @vilhelmp, @keflavich
 * tevcat: @cdeil
 * ukidss: @keflavich
 * utils: @keflavich
-* vizier: @fgrollier
+* vizier: @fgrollier, @keflavich
+* ogle: @autocorr

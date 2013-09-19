@@ -18,3 +18,4 @@ Here is a list of maintainers (their github user name), which we can use to assi
 * utils: @keflavich
 * vizier: @fgrollier, @keflavich
 * ogle: @autocorr
+* gama: @j_t_allen

@@ -1,7 +1,7 @@
 Specifications for AstroQuery modules & functions
 =================================================
 
-(this is very out of date - refer to the [template module](https://github.com/astropy/astroquery/blob/master/docs/template.rst) instead)
+This is very out of date - refer to the `template module <https://github.com/astropy/astroquery/tree/master/astroquery/template_module>`_ instead.
 
 Catalog Query Tools
 -------------------

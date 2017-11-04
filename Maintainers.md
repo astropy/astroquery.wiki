@@ -2,6 +2,7 @@
 Here is a list of maintainers (their github user name), which we can use to assign bug reports and feature requests.
 
 * besancon: @keflavich
+* cosmosim: @agroener
 * fermi: @cdeil
 * irsa: @keflavich
 * irsa_dust: @dshiga, @keflavich

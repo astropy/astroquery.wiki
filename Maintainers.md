@@ -21,3 +21,4 @@ Here is a list of maintainers (their github user name), which we can use to assi
 * ogle: @autocorr
 * gama: @j_t_allen
 * mast: @ceb8
+* jplhorizons: @mkelley

@@ -17,7 +17,7 @@ Here is a list of maintainers (their github user name), which we can use to assi
 * tevcat: @cdeil
 * ukidss: @keflavich
 * utils: @keflavich
-* vizier: @fgrollier, @keflavich
+* vizier: @fgrollier, @gilleslandais, @keflavich
 * ogle: @autocorr
 * gama: @j_t_allen
 * mast: @ceb8

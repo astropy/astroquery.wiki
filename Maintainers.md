@@ -7,7 +7,7 @@ Here is a list of maintainers (their github user name), which we can use to assi
 * irsa: @keflavich
 * irsa_dust: @dshiga, @keflavich
 * magpis: @keflavich
-* ned: @willettk, @keflavich
+* ned: @keflavich
 * nist: @keflavich
 * nrao: @keflavich
 * nvas: @keflavich

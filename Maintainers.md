@@ -1,6 +1,7 @@
 `astroquery` consists of a lot of sub-packages, one for each data service.
 Here is a list of maintainers (their github user name), which we can use to assign bug reports and feature requests.
 
+(this list is very obsolete)
 * besancon: @keflavich
 * cosmosim: @agroener
 * fermi: @cdeil
